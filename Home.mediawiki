@@ -1,3 +1,5 @@
 This is the front page of the OH Baronial Exploration Committee Repository.
 
-You can create a new page by editing any existing page and inserting a [[new link|new page]].
+You can create a new page by editing any existing page and inserting a [[new link|new page]]. After you save the page, you can click on the newly inserted link and you will be prompted to create the page if it doesn't already exist. 
+
+You can also create a new unlinked page by clicking the green "new page" button to the upper right of this text.
