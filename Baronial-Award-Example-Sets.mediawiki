@@ -1,0 +1,6 @@
+= Baronial Award Example Sets =
+
+* [[Barony of Axemoor (Gleann Abhann)|axemoorAwards]]
+* [[Barony of Bhakail|bhakailAwards]]
+* [[Barony of Settmour Swamp|settmourAwards]]
+<!-- * [[Barony of Someplace|someplaceAwards]] (example new link - edit the relevant bits and delete everything before the double opening brackets and after the double closing brackets) -->
