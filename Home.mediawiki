@@ -6,10 +6,11 @@ You can create a new page by editing any existing page and inserting a [[new lin
 You can also create a new unlinked page by clicking the green "new page" button to the upper right of this text. You will need to manually visit a different relevant page and insert a link to your new page. 
 
 To add a new page by link, change the edit mode to "MediaWiki" and use the following syntax: 
- <nowiki>[[Link Text|newPageName]]</nowiki>
+ <nowiki>[[newPageName|Link Text]]</nowiki>
+Please note that the new page's file name goes first and the display text goes last.
 
 -----
 
 = Main Contents =
 
-* [[Baronial Award Example Sets|awardExamples]]
+* [[awardExamples|Baronial Award Example Sets]]
