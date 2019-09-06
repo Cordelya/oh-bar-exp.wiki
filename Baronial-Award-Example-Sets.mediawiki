@@ -1,6 +1,7 @@
 = Baronial Award Example Sets =
 
-* [[Barony of Axemoor (Gleann Abhann)|axemoorAwards]]
-* [[Barony of Bhakail|bhakailAwards]]
-* [[Barony of Settmour Swamp|settmourAwards]]
-<!-- * [[Barony of Someplace|someplaceAwards]] (example new link - edit the relevant bits and delete everything before the double opening brackets and after the double closing brackets) -->
+* [[axemoorAwards|Barony of Axemoor (Gleann Abhann)]]
+* [[bhakailAwards|Barony of Bhakail]]
+* [[settmourAwards|Barony of Settmour Swamp]]
+
+<!-- * [[someplaceAwards|Barony of Someplace]] (example new link - copy and paste the two sets of double brackets and everything in between, then edit what you pasted. The first part inside the double brackets is the new page name. Naming convention: first word all lower case, second and subsequent in initial caps, no spaces. The second part, after the vertical bar, is the display text for the link, which can be anything you want. This text in between the carrots will only show up when editing) -->
