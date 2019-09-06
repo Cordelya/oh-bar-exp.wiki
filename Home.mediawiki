@@ -13,4 +13,4 @@ Please note that the new page's file name goes first and the display text goes l
 
 = Main Contents =
 
-* [[awardExamples|Baronial Award Example Sets]]
+* [[Category: Awards|Baronial Award Example Sets]]
